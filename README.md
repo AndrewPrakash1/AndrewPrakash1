@@ -10,7 +10,7 @@ Machine learning and computer vision. Current research direction: mechanistic in
 
 | Project | What it is |
 | --- | --- |
-| [**model-diff-interp**](https://github.com/AndrewPrakash1/model-diff-interp) | Residual patching on Qwen2.5-0.5B base vs instruct: layer-22 residual closes 96% of the next-token KL gap |
+| [**model-diff-interp**](https://github.com/AndrewPrakash1/model-diff-interp) | Residual patching on Qwen2.5-0.5B base vs instruct: layer-22 residual closes 94.5% of the next-token KL gap |
 | [**deepseek-r1-distill-pi5**](https://github.com/AndrewPrakash1/deepseek-r1-distill-pi5) | DeepSeek-R1-Distill-Qwen-1.5B (Q4_K_M) on Raspberry Pi 5: 12.3 t/s generation at ~2.1 GB peak RAM |
 | [**crispr-ops**](https://github.com/AndrewPrakash1/crispr-ops) | Audits how reference-only CRISPR off-target scores change under a population's common variants, with a re-derivable agent trace |
 | [**machines-play**](https://github.com/AndrewPrakash1/machines-play) | Python mesa island for Cloos et al., *Is this machine playing?* — open-ended agent, persistent text memory, four held-out goals |
