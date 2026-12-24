@@ -1,35 +1,22 @@
-<div align="center">
-
-<picture>
-  <source srcset="./assets/readout.svg" type="image/svg+xml">
-  <img src="./assets/readout.png" alt="WORK LIKE HELL - Elon Musk quote with red Stranger Things-style lightning" width="1200" style="max-width: 100%; height: auto;">
-</picture>
-
-</div>
-
 # Andrew Prakash
 
-**Computer vision · machine learning**
+2nd-year B.Tech, Electronics & VLSI — [Thapar Institute of Engineering and Technology](https://www.thapar.edu/).
 
-Engineering student at [Thapar Institute of Engineering and Technology](https://www.thapar.edu/).
+Machine learning and computer vision. Current research direction: mechanistic interpretability, edge LLM inference, and multi-agent reinforcement learning.
 
-[LinkedIn](https://www.linkedin.com/in/andrew-prakash-2687a2242/) · [X](https://x.com/AndrewBenj71771) · [GitHub](https://github.com/AndrewPrakash1)
-
-## About
-
-I build systems that turn real-world signals into **measurable** models — not just demos.
-
-The interesting part is the number that is still true when the noise drops out. Geometry you can measure. Heat you can predict. A model that was actually learned.
+[LinkedIn](https://www.linkedin.com/in/andrew-prakash-2687a2242) · [Substack](https://andrewpraks.substack.com) · [X](https://x.com/AndrewBenj71771)
 
 ## Work
 
 | Project | What it is |
 | --- | --- |
-| [**OnePass**](https://github.com/AndrewPrakash1/drone-video-3d) | Single-pass drone video → georeferenced, measurable 3D |
-| [**Heat Sink**](https://github.com/AndrewPrakash1/Heat_Sink) | Live CPU power → real-time 2D heat-sink temperature field (finite differences) |
-| [**RegIntel**](https://github.com/AndrewPrakash1/RegIntel) | Scrapes regulatory docs and turns them into structured insights |
-| [**GPT from scratch**](https://github.com/AndrewPrakash1/GPT-Implementation) | Decoder-only GPT implemented in Python |
-| [**CricScope**](https://github.com/AndrewPrakash1/CricScope) | Cricket analytics: insights, visuals, and predictions |
+| [**model-diff-interp**](https://github.com/AndrewPrakash1/model-diff-interp) | Residual patching on Qwen2.5-0.5B base vs instruct: layer-22 residual closes 96% of the next-token KL gap |
+| [**deepseek-r1-distill-pi5**](https://github.com/AndrewPrakash1/deepseek-r1-distill-pi5) | DeepSeek-R1-Distill-Qwen-1.5B (Q4_K_M) on Raspberry Pi 5: 12.3 t/s generation at ~2.1 GB peak RAM |
+| [**crispr-ops**](https://github.com/AndrewPrakash1/crispr-ops) | Audits how reference-only CRISPR off-target scores change under a population's common variants, with a re-derivable agent trace |
+| [**machines-play**](https://github.com/AndrewPrakash1/machines-play) | Python mesa island for Cloos et al., *Is this machine playing?* — open-ended agent, persistent text memory, four held-out goals |
+| [**veriloop**](https://github.com/AndrewPrakash1/veriloop) | State-verified rewards and self-healing post-training for multi-step compliance and database agents (Lexsi AI Safety & Alignment Hackathon, Track 3) |
+| [**OnePass**](https://github.com/AndrewPrakash1/drone-video-3d) | Single-pass drone video → georeferenced, measurable 3D; proxy mission recovers a known 20.0 m length within 1 m / 5% |
+| [**TouchTrace**](https://github.com/AndrewPrakash1/Bios-Ps4) | Egocentric hand tracking (BIOS V2, PS4): composite detection 96% precision / 97% recall, 0 identity switches |
 
 ## Stack
 
@@ -39,4 +26,4 @@ FastAPI · React · Three.js · Docker · Linux · Git
 
 ---
 
-Open to collaborations on computer vision and ML systems that have to be correct.
+Open to research collaborations on interpretability, edge inference, and multi-agent RL.
